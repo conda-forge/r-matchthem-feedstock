@@ -3,7 +3,7 @@
 
 package:
   name: r-matchthem
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 23420cf44cd573e274f9e59504fbc5e91af374f3138e055d7b0f433ba2546a8a
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
